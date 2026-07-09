@@ -1,0 +1,11 @@
+venv/
+embeddings/*.npy
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+.DS_Store
+Thumbs.db
+.vscode/
+*.code-workspace
+desktop.ini
